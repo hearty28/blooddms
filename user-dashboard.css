@@ -1,0 +1,115 @@
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* Background image with transparent white overlay */
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.65),
+            rgba(255, 255, 255, 0.65)
+        ),
+        url('../../image/Federico-Roman-Tirador-02.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    background-color: #f4f7fa;
+    color: #333;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Navbar styling */
+.navbar {
+    width: 100%;
+    background-color: #333;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color:  #3498db;
+    border-radius: 4px;
+}
+
+/* Dashboard container */
+.dashboard-container {
+    margin: 80px auto 40px; /* push down below navbar */
+    padding: 30px 20px;
+    max-width: 900px;
+    background-color: rgba(255, 255, 255, 0.9); /* semi-transparent */
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Headings */
+.dashboard-container h2 {
+    font-size: 28px;
+    color:  #3498db;
+    margin-bottom: 20px;
+}
+
+.dashboard-container h3 {
+    font-size: 22px;
+    margin: 25px 0 15px;
+}
+
+/* Donation history table */
+.donation-history {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.donation-history th, .donation-history td {
+    border: 1px solid #ddd;
+    padding: 12px 10px;
+    text-align: center;
+}
+
+.donation-history th {
+    background-color: #3498db;
+    color: white;
+}
+
+.donation-history tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.donation-history tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* Links inside dashboard */
+.dashboard-container a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dashboard-container a:hover {
+    text-decoration: underline;
+}

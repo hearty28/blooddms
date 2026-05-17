@@ -1,0 +1,175 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.70),
+            rgba(255, 255, 255, 0.70)
+        ),
+        url('../../image/Federico-Roman-Tirador-02.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #333;
+}
+
+/* NAVIGATION */
+nav {
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #7d3cb5;
+    font-weight: 600;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #b06be3;
+}
+
+/* CONTAINER */
+.dashboard-container {
+    width: 95%;
+    margin: 40px auto;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    color: #5b2c83;
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+}
+
+/* TABLE CONTAINER */
+.table-container {
+    overflow-x: auto;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    padding: 20px;
+
+    box-shadow:
+        0 8px 32px rgba(31, 38, 135, 0.15);
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1200px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* HEADER */
+thead {
+    background: linear-gradient(135deg, #8e44ad, #6c3483);
+    color: white;
+}
+
+th {
+    padding: 18px;
+    text-align: left;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+/* BODY */
+td {
+    padding: 16px;
+    font-size: 14px;
+    color: #333;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+/* ROW COLORS */
+tbody tr:nth-child(even) {
+    background-color: rgba(255,255,255,0.55);
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgba(245,240,250,0.7);
+}
+
+/* HOVER EFFECT */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background-color: rgba(142, 68, 173, 0.15);
+    transform: scale(1.005);
+}
+
+/* SCROLLBAR */
+.table-container::-webkit-scrollbar {
+    height: 10px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: #eee;
+    border-radius: 10px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #8e44ad;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
